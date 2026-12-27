@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.90",
+  "minecraft:item": {
+    "description": {
+      "identifier": "givooo:elemental_core",
+      "menu_category": { "category": "equipment" }
+    },
+    "components": {
+      "minecraft:icon": "elemental_core",
+      "minecraft:display_name": { "value": "item.givooo:elemental_core" },
+      "minecraft:max_stack_size": 1,
+      "minecraft:hand_equipped": true,
+      "minecraft:glint": true,
+      "minecraft:use_modifiers": {
+        "use_duration": 0.7,
+        "movement_modifier": 0.4
+      },
+      "minecraft:use_animation": "bow",
+      "givooo:elemental": {}
+    }
+  }
+}
