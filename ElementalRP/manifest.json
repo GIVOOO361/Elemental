@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Givooo Elemental RP",
+    "description": "Elemental animations and textures",
+    "uuid": "d4e8b193-7a2f-4c6d-8b5e-1f9a3c7d2e60",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 100]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a6c1f5e8-2d9b-4e7a-b4c3-8f0d6a9e1b52",
+      "version": [1, 0, 0]
+    }
+  ]
+}
