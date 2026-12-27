@@ -1,0 +1,31 @@
+name: Build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pack addon
+        run: |
+          pip install -q pillow
+          python3 - << 'PY'
+          from PIL import Image, ImageDraw
+          import os
+          os.makedirs("ElementalRP/textures/items", exist_ok=True)
+          im = Image.new("RGBA", (16, 16), (0, 0, 0, 0))
+          d = ImageDraw.Draw(im)
+          d.polygon([(8,0),(15,7),(8,8)], fill=(255,210,0,255))
+          d.polygon([(8,0),(1,7),(8,8)], fill=(255,60,0,255))
+          d.polygon([(1,7),(8,15),(8,8)], fill=(0,170,255,255))
+          d.polygon([(15,7),(8,15),(8,8)], fill=(120,80,20,255))
+          d.polygon([(8,3),(11,7),(8,11),(5,7)], fill=(255,255,255,255))
+          d.polygon([(8,5),(10,7),(8,9),(6,7)], fill=(200,0,255,255))
+          im.save("ElementalRP/textures/items/elemental_core.png")
+          PY
+          cd ElementalBP && zip -r ../ElementalBP.mcpack . && cd ..
+          cd ElementalRP && zip -r ../ElementalRP.mcpack . && cd ..
+          zip GivoooElemental.mcaddon ElementalBP.mcpack ElementalRP.mcpack
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GivoooElemental
+          path: GivoooElemental.mcaddon
