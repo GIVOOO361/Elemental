@@ -1,0 +1,26 @@
+{
+  "format_version": "1.10.0",
+  "minecraft:attachable": {
+    "description": {
+      "identifier": "givooo:elemental_core",
+      "materials": {
+        "default": "entity_alphatest",
+        "enchanted": "entity_alphatest_glint"
+      },
+      "textures": {
+        "default": "textures/items/elemental_core",
+        "enchanted": "textures/misc/enchanted_item_glint"
+      },
+      "geometry": {
+        "default": "geometry.elemental_core"
+      },
+      "animations": {
+        "orbit": "animation.elemental.orbit"
+      },
+      "scripts": {
+        "animate": ["orbit"]
+      },
+      "render_controllers": ["controller.render.item_default"]
+    }
+  }
+}
