@@ -1,0 +1,30 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Givooo Elemental BP",
+    "description": "Elemental powers by GIVOOO361",
+    "uuid": "8f2a6c41-3d5e-4a7b-9c1f-2e6d8a4b5c70",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 100]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "1b7e9d02-6a4c-4f8d-b3e5-9a2c7d6f1e84",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "5c9a3f76-8e1d-4b2a-a6c9-3d7f0e5b8a21",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.1.0"
+    }
+  ]
+}
